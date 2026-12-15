@@ -32,4 +32,8 @@ Local and CI measurements must not be pooled. Ratios of medians differ from medi
 
 Author-owned software is provided under [MIT](LICENSE-MIT.txt); author-owned research data and documentation under CC BY 4.0. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for scope and third-party exclusions.
 
-Cite Vladimir A. Madin, *Structural evolution and equivalence-preserving optimization of a browser-based application* (research artifact), GitHub, https://github.com/vmadin81-ui/pacman-ijict-artifact, and the **exact commit SHA** used. Use a commit-specific URL (GitHub's tree view for that SHA), not just the mutable default branch. A repository commit identifier is not a DOI.
+**Archived release (version 1.0.0): [10.5281/zenodo.25221400](https://doi.org/10.5281/zenodo.25221400)**. The [Zenodo record](https://zenodo.org/records/25221400) preserves the exact [GitHub release `ijict-artifact-v1.0.0`](https://github.com/vmadin81-ui/pacman-ijict-artifact/releases/tag/ijict-artifact-v1.0.0), commit `18fe47ac9387cbdbefb19ac8149cf068fead5ea1`. All 132 files in the ZIP were verified against that commit before deposit. This DOI identifies the research artifact, not the manuscript.
+
+Suggested citation: Madin, V. A. (2026). *Structural evolution and equivalence-preserving optimization of a browser-based application: Research artifact* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25221400
+
+For reproducibility, cite the version-specific DOI rather than the all-versions DOI. The DOI links on the default branch were added after archival; the original release and its tag are unchanged.
