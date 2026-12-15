@@ -86,12 +86,17 @@ function measureAST(file,html,code){
  const l=functions.map(x=>x.lines);
  return {legacy:{file,htmlLines:html.trimEnd().split(/\r?\n/).length,jsLines:code.split(/\r?\n/).length,jsNonblankLines:code.split(/\r?\n/).filter(l=>l.trim()).length,classes,globalBindings,functions:functions.length,meanFunctionLines:+(l.reduce((a,b)=>a+b,0)/l.length).toFixed(2),complexityProxy,syntaxDiagnostics:ast.parseDiagnostics.length},functions,lengths:stats(l),lengthHistogram:histogram(l)};
 }
-const releaseFiles=git('ls-tree','-r','--name-only',RELEASE,'versions').split('\n').filter(x=>x.endsWith('.html'));
+// Publication copy: use the exact original Git-tree manifest; same file and blob checks.
+// The private Git commit itself is not required or copied to the public repository.
+const provenance=require('../../../tools/verify_artifact.cjs').historicalManifest();
+assert.equal(provenance.upstream_commit,RELEASE);
+const frozen=new Map(provenance.files.filter(x=>x.path.startsWith('versions/')).map(x=>[x.path,x.git_blob_sha1]));
+const releaseFiles=[...frozen.keys()];
 assert.equal(releaseFiles.length,12);
 assert.deepEqual([...releaseFiles].sort(),legacy.results.map(x=>'versions/'+x.file).sort());
 const versions=[],functionRows=[],complexityRows=[],coverageRows=[],sources=[];
 for(const archived of legacy.results){
- const file=archived.file,relative='versions/'+file,raw=fs.readFileSync(path.join(ROOT,relative)),blob=git('hash-object',relative),expected=git('rev-parse',RELEASE+':'+relative);
+ const file=archived.file,relative='versions/'+file,raw=fs.readFileSync(path.join(ROOT,relative)),blob=git('hash-object',relative),expected=frozen.get(relative);
  assert.equal(blob,expected,'Frozen source changed '+file);sources.push({file,git_blob:blob,sha256:hash(raw)});
  const html=raw.toString('utf8'),scripts=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];assert.equal(scripts.length,1,'Legacy extraction assumes one script '+file);
  const code=scripts[0][1].trim(),A=measureAST(file,html,code),E=measureESLint(code);

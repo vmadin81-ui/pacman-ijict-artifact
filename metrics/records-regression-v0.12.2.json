@@ -1,0 +1,43 @@
+{
+  "baseline": "30dc483712bf4e9ebf05630bda05a6744a45606f",
+  "candidate": "34e0211924a83d94719448247fe8490dab66ace4",
+  "seeds": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809
+  ],
+  "summary": [
+    {
+      "level": "easy",
+      "pairs": 30,
+      "wins": 20,
+      "steps": 357454
+    },
+    {
+      "level": "normal",
+      "pairs": 30,
+      "wins": 17,
+      "steps": 231595
+    },
+    {
+      "level": "hard",
+      "pairs": 30,
+      "wins": 11,
+      "steps": 176380
+    },
+    {
+      "level": "expert",
+      "pairs": 30,
+      "wins": 9,
+      "steps": 148530
+    }
+  ],
+  "environment": "DOM/Canvas stubs, no storage or audio API; exact campaign records compared"
+}

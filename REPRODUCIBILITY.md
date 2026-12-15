@@ -51,6 +51,12 @@ print("25 CSV files verified")
 
 Use `tables/table-1-structural.csv`, `tables/table-2-search.csv` and `tables/table-3-renderer.csv` to inspect the full-precision publication values. The descriptive and contrast tables in `data/E2/` and `data/E3/` support the paired bootstrap intervals and interquartile ranges. `data/E2-CI/` and `data/E3-CI/` are separate subsequent runs, not additional local observations.
 
+The additional `historical-manifest.json` fixes the exact original upstream Git blob hashes and lengths for 12 historical HTML files and 15 replay JSON reports. Run the dependency-free check:
+
+```sh
+node tools/verify_artifact.cjs
+```
+
 ## 3. New E2/E3 executions
 
 These runners use fresh output directories and require a clean Git checkout. Run them before scripts that write tracked or untracked output inside the checkout, or use separate clean checkouts. Use output paths outside the checkout, with an existing parent and non-existing final directories. Supply the actual observed power profile and background-load descriptions; the commands do not set these conditions.
@@ -91,17 +97,25 @@ npm run metrics
 npm run quality
 ```
 
-Inspect the resulting reports and exit statuses; these commands have not been executed as part of this documentation update. The browser test targets Chromium. The campaign simulation compares registered outcomes/transitions, not full states at every step.
+Inspect the resulting reports and exit statuses. During packaging, a fresh local copy was checked under Node.js 24.24.0: the three regenerated E1 CSVs were byte-identical to the deposit and `node tools/test_final_audit.cjs` passed 16 checks. This was a packaging check, not a replacement for the original Node.js 22 experimental environment. The browser test targets Chromium. The campaign simulation compares registered outcomes/transitions, not full states at every step.
 
-The preserved E4 command is:
+The E4 public-checkout command is:
 
 ```sh
 node research/ijict/scripts/e4_analyze.cjs ../ijict-new-runs/e4
 ```
 
-**Not a standalone public rerun:** E4 explicitly requires upstream Git object `aaf3ca5dde1e70ee2a94b2f3571dd7b251f4bc66` to check historical blobs; that commit is absent from the public repository. Use the complete authorized research checkout for this protocol. The E4 CSV and selected original AST report remain available for inspection. Do not bypass the original hash check.
+E4 continues to check the historical source inventory, exact Git blob hashes, original AST fields and pinned analyzer versions. The public version replaces only the upstream Git lookup with the exact original tree entries in `historical-manifest.json`. The private Git history is not published. The original PowerShell independent audit (`e4_independent_audit.ps1`) still requires the complete authorized source checkout. 
 
-Likewise, `node tools/replay_history.cjs` requires original historical per-scenario archives (e.g. `metrics/balance-v0.10.json`, `metrics/map-classic-v0.12.0.json`); the public repository only includes selected summary reports, not all these archives. The E2/E3 publication scripts reference original run directories and CI analysis summaries not all included here. They are retained for methodological transparency; they are not advertised as standalone commands for the public checkout.
+The original historical replay comparison inputs are now included, with unchanged Git blob IDs:
+
+```sh
+node tools/replay_history.cjs
+```
+
+The replay writes a new `metrics/historical-replay-v1.0.json` and is potentially time-consuming. Run it in a separate scratch checkout and inspect the exit status; it does not overwrite the deposited historical reports. 
+
+The E2/E3 publication scripts reference original run directories and CI analysis summaries not all included here. They are retained for methodological transparency; they are not advertised as standalone commands for the public checkout.
 
 ## 5. Scope of verification
 

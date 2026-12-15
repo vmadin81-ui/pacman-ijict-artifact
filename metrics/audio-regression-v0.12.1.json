@@ -1,0 +1,48 @@
+{
+  "baseline": "06917ca33895514f16ad2bceebc9e9419509b767",
+  "candidate": "30dc483712bf4e9ebf05630bda05a6744a45606f",
+  "seeds": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709
+  ],
+  "environment": "DOM Canvas stubs, no audio context; compare campaign outcome and recorded transitions",
+  "rows": [
+    {
+      "level": "easy",
+      "sessions": 30,
+      "wins": 18,
+      "steps": 344368,
+      "matched": true
+    },
+    {
+      "level": "normal",
+      "sessions": 30,
+      "wins": 16,
+      "steps": 227918,
+      "matched": true
+    },
+    {
+      "level": "hard",
+      "sessions": 30,
+      "wins": 10,
+      "steps": 170164,
+      "matched": true
+    },
+    {
+      "level": "expert",
+      "sessions": 30,
+      "wins": 8,
+      "steps": 140609,
+      "matched": true
+    }
+  ],
+  "total": 883059
+}

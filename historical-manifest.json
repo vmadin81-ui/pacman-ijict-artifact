@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "upstream_commit": "aaf3ca5dde1e70ee2a94b2f3571dd7b251f4bc66",
+  "description": "Exact upstream Git tree entries for the 12 frozen E4 HTML versions and 15 historical regression reports. Recorded from the authorized original research repository; all copied blob IDs verified against the source tree.",
+  "files": [
+    {
+      "path": "metrics/audio-regression-v0.12.1.json",
+      "size": 855,
+      "git_blob_sha1": "dd6c67b75334d89a1e303bab1278f40a5a2598ce"
+    },
+    {
+      "path": "metrics/balance-expert-repeat-v0.11.1.json",
+      "size": 22934,
+      "git_blob_sha1": "199f4d5012a24fbbdea654c324da34471ef50c4f"
+    },
+    {
+      "path": "metrics/balance-expert-sweep-v0.11.1.json",
+      "size": 44561,
+      "git_blob_sha1": "750bdda09280df3eca2905b68b5ca75c88997855"
+    },
+    {
+      "path": "metrics/balance-expert-validation-v0.11.1.json",
+      "size": 104197,
+      "git_blob_sha1": "1dd27c34bdf01c5992c45eb20242baffe6fe4a03"
+    },
+    {
+      "path": "metrics/balance-levels-v0.11.1.json",
+      "size": 142722,
+      "git_blob_sha1": "af7b5f6c1b9c45a1e4405801417cb2fa58ad90b4"
+    },
+    {
+      "path": "metrics/balance-v0.10.json",
+      "size": 17174,
+      "git_blob_sha1": "3af7ab107151707341522177c52c9e467a9cbb78"
+    },
+    {
+      "path": "metrics/balance-v0.11.1.json",
+      "size": 60495,
+      "git_blob_sha1": "8c1bb8ff397c90deaba64c3d4d0139c370f29c27"
+    },
+    {
+      "path": "metrics/campaign-order-a-v0.12.0.json",
+      "size": 396526,
+      "git_blob_sha1": "b052420a09e0a0ff9f69a7decdf9f45c0b3e76dd"
+    },
+    {
+      "path": "metrics/campaign-order-b-v0.12.0.json",
+      "size": 408219,
+      "git_blob_sha1": "0f92084dd98ca064009ab09df7d32095ed56167c"
+    },
+    {
+      "path": "metrics/campaign-order-c-v0.12.0.json",
+      "size": 402867,
+      "git_blob_sha1": "5ef6cab544af57bd202d234ed0d2a18a3e9c79d8"
+    },
+    {
+      "path": "metrics/campaign-v0.12.0.json",
+      "size": 171332,
+      "git_blob_sha1": "098a8690cbccbe81b53fd560d0c6b30c47a7981d"
+    },
+    {
+      "path": "metrics/map-classic-v0.12.0.json",
+      "size": 170938,
+      "git_blob_sha1": "6d66eb513e2c9b402d209b9d8d2bf69e4290d353"
+    },
+    {
+      "path": "metrics/map-crossroads-v0.12.0.json",
+      "size": 172910,
+      "git_blob_sha1": "29a314bea5086de37dd6cd940203c423aaf0afbc"
+    },
+    {
+      "path": "metrics/map-labyrinth-v0.12.0.json",
+      "size": 172052,
+      "git_blob_sha1": "17ee62cac9a28926618fb3e7714fdf0a7cb87c0b"
+    },
+    {
+      "path": "metrics/records-regression-v0.12.2.json",
+      "size": 724,
+      "git_blob_sha1": "1e36f36e2ad4047c240d905b3a66a201e57c102b"
+    },
+    {
+      "path": "versions/pacman_v0.06.html",
+      "size": 11822,
+      "git_blob_sha1": "ddcecdf7ff629b4e96da2bab0dbee06a50b0a4e4"
+    },
+    {
+      "path": "versions/pacman_v0.07.html",
+      "size": 8700,
+      "git_blob_sha1": "d14e37b977d354c14f755bc0639ffefd2de63f25"
+    },
+    {
+      "path": "versions/pacman_v0.08.1.html",
+      "size": 10321,
+      "git_blob_sha1": "987cfa57380d61c99103b84f55c69c31a3381c59"
+    },
+    {
+      "path": "versions/pacman_v0.08.html",
+      "size": 7830,
+      "git_blob_sha1": "5d5e4302246bc69c2334882bf491e354da454251"
+    },
+    {
+      "path": "versions/pacman_v0.09.html",
+      "size": 14054,
+      "git_blob_sha1": "60e5a2b1b62ac0684d9a2c2cb59b810035c80fcb"
+    },
+    {
+      "path": "versions/pacman_v0.10.html",
+      "size": 20459,
+      "git_blob_sha1": "cfd6756956056e930e21751465f74d9dd9519fe4"
+    },
+    {
+      "path": "versions/pacman_v0.11.1.html",
+      "size": 30034,
+      "git_blob_sha1": "f1b94cd9ea5e95abce8345af13b6510a3601560c"
+    },
+    {
+      "path": "versions/pacman_v0.11.html",
+      "size": 27878,
+      "git_blob_sha1": "fa66cb893e03967754993ab1bc325c8612bbe8db"
+    },
+    {
+      "path": "versions/pacman_v0.12.0.html",
+      "size": 33948,
+      "git_blob_sha1": "06917ca33895514f16ad2bceebc9e9419509b767"
+    },
+    {
+      "path": "versions/pacman_v0.12.1.html",
+      "size": 40165,
+      "git_blob_sha1": "30dc483712bf4e9ebf05630bda05a6744a45606f"
+    },
+    {
+      "path": "versions/pacman_v0.12.2.html",
+      "size": 48501,
+      "git_blob_sha1": "34e0211924a83d94719448247fe8490dab66ace4"
+    },
+    {
+      "path": "versions/pacman_v1.0.html",
+      "size": 52896,
+      "git_blob_sha1": "57b3cee62c16b623b124cd3983af63c941e24eaa"
+    }
+  ]
+}

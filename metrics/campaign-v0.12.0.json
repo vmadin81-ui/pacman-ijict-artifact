@@ -1,0 +1,8562 @@
+{
+  "source_blob": "6497f1629c808a133c9b40a0e8e9a04e212b97dd",
+  "seeds": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419
+  ],
+  "limit": 30000,
+  "method": "actual collection, DOM/Canvas stubs; distances rebuilt on level transition; 5% random legal decision for collectors",
+  "summary": [
+    {
+      "level": "easy",
+      "mode": "random",
+      "n": 20,
+      "level2": 2,
+      "level3": 0,
+      "wins": 0,
+      "losses": 20,
+      "timeout": 0,
+      "meanLives": 0,
+      "meanCollected": 96.25
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "n": 20,
+      "level2": 20,
+      "level3": 16,
+      "wins": 14,
+      "losses": 6,
+      "timeout": 0,
+      "meanLives": 1.15,
+      "meanCollected": 289.15
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "n": 20,
+      "level2": 20,
+      "level3": 20,
+      "wins": 20,
+      "losses": 0,
+      "timeout": 0,
+      "meanLives": 3,
+      "meanCollected": 316
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "n": 20,
+      "level2": 0,
+      "level3": 0,
+      "wins": 0,
+      "losses": 20,
+      "timeout": 0,
+      "meanLives": 0,
+      "meanCollected": 53.6
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "n": 20,
+      "level2": 16,
+      "level3": 10,
+      "wins": 5,
+      "losses": 15,
+      "timeout": 0,
+      "meanLives": 0.4,
+      "meanCollected": 217.1
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "n": 20,
+      "level2": 20,
+      "level3": 20,
+      "wins": 20,
+      "losses": 0,
+      "timeout": 0,
+      "meanLives": 3,
+      "meanCollected": 316
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "n": 20,
+      "level2": 0,
+      "level3": 0,
+      "wins": 0,
+      "losses": 20,
+      "timeout": 0,
+      "meanLives": 0,
+      "meanCollected": 31.75
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "n": 20,
+      "level2": 12,
+      "level3": 4,
+      "wins": 1,
+      "losses": 19,
+      "timeout": 0,
+      "meanLives": 0.15,
+      "meanCollected": 150.9
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "n": 20,
+      "level2": 20,
+      "level3": 20,
+      "wins": 20,
+      "losses": 0,
+      "timeout": 0,
+      "meanLives": 2.95,
+      "meanCollected": 316
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "n": 20,
+      "level2": 0,
+      "level3": 0,
+      "wins": 0,
+      "losses": 20,
+      "timeout": 0,
+      "meanLives": 0,
+      "meanCollected": 22.25
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "n": 20,
+      "level2": 8,
+      "level3": 0,
+      "wins": 0,
+      "losses": 20,
+      "timeout": 0,
+      "meanLives": 0,
+      "meanCollected": 99.2
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "n": 20,
+      "level2": 19,
+      "level3": 19,
+      "wins": 16,
+      "losses": 4,
+      "timeout": 0,
+      "meanLives": 1.45,
+      "meanCollected": 297.4
+    }
+  ],
+  "transitions": 246,
+  "rows": [
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 400,
+      "steps": 25018,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1150,
+      "collected": 99,
+      "firstLoss": 6422,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 401,
+      "steps": 20446,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1920,
+      "collected": 164,
+      "firstLoss": 11876,
+      "errors": 0,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 16178,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 16298,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 402,
+      "steps": 14168,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1390,
+      "collected": 103,
+      "firstLoss": 11031,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 403,
+      "steps": 11617,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1290,
+      "collected": 93,
+      "firstLoss": 6401,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 404,
+      "steps": 18800,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1950,
+      "collected": 175,
+      "firstLoss": 7372,
+      "errors": 0,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 14249,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 14369,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 405,
+      "steps": 11490,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1180,
+      "collected": 102,
+      "firstLoss": 2622,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 406,
+      "steps": 18374,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1180,
+      "collected": 102,
+      "firstLoss": 10984,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 407,
+      "steps": 21259,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1110,
+      "collected": 99,
+      "firstLoss": 8888,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 408,
+      "steps": 18514,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1110,
+      "collected": 99,
+      "firstLoss": 1924,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 409,
+      "steps": 14681,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1120,
+      "collected": 100,
+      "firstLoss": 12685,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 410,
+      "steps": 4739,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 510,
+      "collected": 43,
+      "firstLoss": 3353,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 411,
+      "steps": 16278,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1160,
+      "collected": 100,
+      "firstLoss": 8235,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 412,
+      "steps": 10859,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 920,
+      "collected": 80,
+      "firstLoss": 7157,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 413,
+      "steps": 15123,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1300,
+      "collected": 98,
+      "firstLoss": 9151,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 414,
+      "steps": 6457,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 740,
+      "collected": 66,
+      "firstLoss": 1881,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 415,
+      "steps": 6831,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 700,
+      "collected": 62,
+      "firstLoss": 2244,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 416,
+      "steps": 18420,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 860,
+      "collected": 78,
+      "firstLoss": 1638,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 417,
+      "steps": 20023,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1130,
+      "collected": 97,
+      "firstLoss": 18082,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 418,
+      "steps": 15662,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1030,
+      "collected": 91,
+      "firstLoss": 7149,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "random",
+      "seed": 419,
+      "steps": 9058,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 820,
+      "collected": 74,
+      "firstLoss": 1914,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 400,
+      "steps": 5291,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2390,
+      "collected": 175,
+      "firstLoss": 3297,
+      "errors": 12,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3051,
+          "lives": 3,
+          "score": 1600
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1600,
+          "scoreAfter": 1600,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 401,
+      "steps": 9391,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 1358,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3189,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6540,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9391,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3309,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6660,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 402,
+      "steps": 9115,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": 2442,
+      "errors": 16,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2953,
+          "lives": 2,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6344,
+          "lives": 2,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9115,
+          "lives": 2,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3073,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6464,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 403,
+      "steps": 6426,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2320,
+      "collected": 204,
+      "firstLoss": 3451,
+      "errors": 23,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3091,
+          "lives": 3,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3211,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 404,
+      "steps": 9448,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 4240,
+      "collected": 316,
+      "firstLoss": 2836,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3187,
+          "lives": 2,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6677,
+          "lives": 1,
+          "score": 2880
+        },
+        {
+          "level": 3,
+          "step": 9448,
+          "lives": 1,
+          "score": 4240
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3307,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6797,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2880,
+          "scoreAfter": 2880,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 405,
+      "steps": 9595,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": 2464,
+      "errors": 32,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3295,
+          "lives": 2,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6686,
+          "lives": 2,
+          "score": 2880
+        },
+        {
+          "level": 3,
+          "step": 9595,
+          "lives": 1,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3415,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6806,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2880,
+          "scoreAfter": 2880,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 406,
+      "steps": 7537,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3320,
+      "collected": 260,
+      "firstLoss": 322,
+      "errors": 16,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2833,
+          "lives": 2,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6264,
+          "lives": 2,
+          "score": 2880
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2953,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6384,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2880,
+          "scoreAfter": 2880,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 407,
+      "steps": 9833,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 512,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3343,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6834,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9833,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3463,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6954,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 408,
+      "steps": 6705,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2590,
+      "collected": 211,
+      "firstLoss": 2812,
+      "errors": 16,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3123,
+          "lives": 2,
+          "score": 1400
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3243,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 409,
+      "steps": 9777,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": 2074,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3265,
+          "lives": 2,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6846,
+          "lives": 1,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9777,
+          "lives": 1,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3385,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6966,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 410,
+      "steps": 8973,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 16,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6242,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 8973,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6362,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 411,
+      "steps": 9041,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 4240,
+      "collected": 316,
+      "firstLoss": 3587,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2851,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6118,
+          "lives": 2,
+          "score": 2880
+        },
+        {
+          "level": 3,
+          "step": 9041,
+          "lives": 1,
+          "score": 4240
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2971,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6238,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2880,
+          "scoreAfter": 2880,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 412,
+      "steps": 9140,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": 5937,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2811,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6468,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9140,
+          "lives": 1,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2931,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6588,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 413,
+      "steps": 9797,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 9466,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3051,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6562,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9797,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6682,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 414,
+      "steps": 9624,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": 2991,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3302,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6853,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9624,
+          "lives": 2,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3422,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6973,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 415,
+      "steps": 9266,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3610,
+      "collected": 313,
+      "firstLoss": 180,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3182,
+          "lives": 1,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6453,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3302,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6573,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 416,
+      "steps": 9662,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": 441,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3112,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6463,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9662,
+          "lives": 1,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3232,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6583,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 417,
+      "steps": 8933,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 18,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2811,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6082,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 8933,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2931,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6202,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 418,
+      "steps": 9579,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 4240,
+      "collected": 316,
+      "firstLoss": 8228,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2971,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6442,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9579,
+          "lives": 2,
+          "score": 4240
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6562,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "nearest",
+      "seed": 419,
+      "steps": 5377,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2240,
+      "collected": 196,
+      "firstLoss": 180,
+      "errors": 14,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 2,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 400,
+      "steps": 9273,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2991,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6502,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9273,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3111,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6622,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 401,
+      "steps": 9173,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3051,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6402,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9173,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 402,
+      "steps": 9173,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 16,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2971,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6482,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9173,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6602,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 403,
+      "steps": 10333,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 34,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 4131,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7442,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10333,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4251,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7562,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 404,
+      "steps": 11133,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 4851,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 8282,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 11133,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4971,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8402,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 405,
+      "steps": 10013,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 33,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3291,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6842,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10013,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3411,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6962,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 406,
+      "steps": 9573,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6402,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9573,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 407,
+      "steps": 9913,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3071,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7062,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9913,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3191,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7182,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 408,
+      "steps": 9293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 19,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2971,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6562,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9293,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6682,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 409,
+      "steps": 11533,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3131,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6762,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11533,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3251,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6882,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 410,
+      "steps": 9913,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 18,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3391,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6942,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9913,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3511,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7062,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 411,
+      "steps": 9293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3091,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6482,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9293,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3211,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6602,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 412,
+      "steps": 9213,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3091,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6482,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9213,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3211,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6602,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 413,
+      "steps": 10533,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 27,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3371,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6762,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10533,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3491,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6882,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 414,
+      "steps": 9213,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3171,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6562,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9213,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3291,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6682,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 415,
+      "steps": 9693,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3291,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6522,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9693,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3411,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6642,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 416,
+      "steps": 10293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4240,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3931,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 7522,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10293,
+          "lives": 3,
+          "score": 4240
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7642,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 417,
+      "steps": 10213,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 4051,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7402,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10213,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 418,
+      "steps": 9593,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2831,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6142,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9593,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2951,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6262,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "easy",
+      "mode": "smart",
+      "seed": 419,
+      "steps": 9893,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3491,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7082,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9893,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3611,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7202,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 400,
+      "steps": 5501,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 880,
+      "collected": 76,
+      "firstLoss": 2397,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 401,
+      "steps": 6753,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 810,
+      "collected": 73,
+      "firstLoss": 730,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 402,
+      "steps": 4408,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 530,
+      "collected": 49,
+      "firstLoss": 2170,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 403,
+      "steps": 4337,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 930,
+      "collected": 61,
+      "firstLoss": 1298,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 404,
+      "steps": 3041,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 360,
+      "collected": 36,
+      "firstLoss": 852,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 405,
+      "steps": 5789,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 930,
+      "collected": 81,
+      "firstLoss": 1464,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 406,
+      "steps": 6016,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1030,
+      "collected": 71,
+      "firstLoss": 4667,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 407,
+      "steps": 3551,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 430,
+      "collected": 39,
+      "firstLoss": 677,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 408,
+      "steps": 3336,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 450,
+      "collected": 41,
+      "firstLoss": 1870,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 409,
+      "steps": 2865,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 670,
+      "collected": 43,
+      "firstLoss": 763,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 410,
+      "steps": 2741,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 420,
+      "collected": 38,
+      "firstLoss": 734,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 411,
+      "steps": 5031,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 710,
+      "collected": 67,
+      "firstLoss": 617,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 412,
+      "steps": 2404,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 360,
+      "collected": 36,
+      "firstLoss": 1006,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 413,
+      "steps": 3042,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 370,
+      "collected": 37,
+      "firstLoss": 1397,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 414,
+      "steps": 2508,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 310,
+      "collected": 31,
+      "firstLoss": 699,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 415,
+      "steps": 2938,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 420,
+      "collected": 42,
+      "firstLoss": 593,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 416,
+      "steps": 3306,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 530,
+      "collected": 49,
+      "firstLoss": 769,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 417,
+      "steps": 4854,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 760,
+      "collected": 72,
+      "firstLoss": 2725,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 418,
+      "steps": 3491,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 780,
+      "collected": 70,
+      "firstLoss": 647,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "random",
+      "seed": 419,
+      "steps": 4196,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 720,
+      "collected": 60,
+      "firstLoss": 3071,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 400,
+      "steps": 2922,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1100,
+      "collected": 98,
+      "firstLoss": 950,
+      "errors": 6,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 401,
+      "steps": 9315,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3510,
+      "collected": 307,
+      "firstLoss": 3587,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6616,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6736,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 402,
+      "steps": 4850,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1900,
+      "collected": 170,
+      "firstLoss": 2353,
+      "errors": 10,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3024,
+          "lives": 2,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3144,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 403,
+      "steps": 4531,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1790,
+      "collected": 159,
+      "firstLoss": 1989,
+      "errors": 15,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3120,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3240,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 404,
+      "steps": 5235,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2320,
+      "collected": 188,
+      "firstLoss": 703,
+      "errors": 13,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3227,
+          "lives": 1,
+          "score": 1400
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3347,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 405,
+      "steps": 2031,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 800,
+      "collected": 76,
+      "firstLoss": 839,
+      "errors": 7,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 406,
+      "steps": 8441,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3790,
+      "collected": 295,
+      "firstLoss": 303,
+      "errors": 18,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2934,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6350,
+          "lives": 1,
+          "score": 2680
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3054,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6470,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 407,
+      "steps": 4010,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1550,
+      "collected": 139,
+      "firstLoss": 480,
+      "errors": 9,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3111,
+          "lives": 2,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3231,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 408,
+      "steps": 9498,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 3876,
+      "errors": 19,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6687,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9498,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6807,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 409,
+      "steps": 3373,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1390,
+      "collected": 103,
+      "firstLoss": 1212,
+      "errors": 9,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 410,
+      "steps": 9188,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": 8557,
+      "errors": 17,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6242,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9188,
+          "lives": 2,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6362,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 411,
+      "steps": 7827,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3190,
+      "collected": 263,
+      "firstLoss": 725,
+      "errors": 18,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3392,
+          "lives": 1,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6623,
+          "lives": 1,
+          "score": 2680
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3512,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6743,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 412,
+      "steps": 9287,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 5831,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2811,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6482,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9287,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2931,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6602,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 413,
+      "steps": 3517,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1140,
+      "collected": 102,
+      "firstLoss": 2064,
+      "errors": 13,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 414,
+      "steps": 9458,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 2865,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3216,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6687,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9458,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3336,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6807,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 415,
+      "steps": 4793,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1880,
+      "collected": 164,
+      "firstLoss": 169,
+      "errors": 13,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3243,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3363,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 416,
+      "steps": 8072,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3370,
+      "collected": 277,
+      "firstLoss": 414,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3125,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6479,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3245,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6599,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 417,
+      "steps": 9511,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 369,
+      "errors": 18,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3109,
+          "lives": 1,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6700,
+          "lives": 1,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9511,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3229,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6820,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 418,
+      "steps": 8216,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3400,
+      "collected": 280,
+      "firstLoss": 4275,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2971,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6539,
+          "lives": 1,
+          "score": 2680
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6659,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "nearest",
+      "seed": 419,
+      "steps": 4114,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1570,
+      "collected": 141,
+      "firstLoss": 169,
+      "errors": 9,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3125,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3245,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 400,
+      "steps": 9693,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3291,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6842,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9693,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3411,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6962,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 401,
+      "steps": 9773,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3051,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6722,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9773,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6842,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 402,
+      "steps": 10093,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 19,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2971,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6602,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10093,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6722,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 403,
+      "steps": 10013,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 32,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3051,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7002,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10013,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7122,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 404,
+      "steps": 9813,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3211,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6722,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9813,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3331,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6842,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 405,
+      "steps": 10733,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 38,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3411,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7762,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10733,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3531,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7882,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 406,
+      "steps": 10293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3011,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6922,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10293,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3131,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7042,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 407,
+      "steps": 10113,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3331,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7222,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10113,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3451,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7342,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 408,
+      "steps": 9713,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 19,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2971,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6622,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9713,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6742,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 409,
+      "steps": 12813,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 29,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3611,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8962,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 12813,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3731,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 9082,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 410,
+      "steps": 10553,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3551,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7222,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10553,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3671,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7342,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 411,
+      "steps": 10073,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2851,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6522,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10073,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2971,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6642,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 412,
+      "steps": 9933,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6762,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9933,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6882,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 413,
+      "steps": 10813,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 29,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3131,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7922,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10813,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3251,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8042,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 414,
+      "steps": 10493,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 27,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3531,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6922,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10493,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3651,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7042,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 415,
+      "steps": 10213,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3131,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6762,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10213,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3251,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6882,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 416,
+      "steps": 10273,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3571,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 7262,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10273,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3691,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7382,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 417,
+      "steps": 12293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 27,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3011,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8842,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 12293,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3131,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8962,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 418,
+      "steps": 9733,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2811,
+          "lives": 3,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 7002,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 9733,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2931,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7122,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "normal",
+      "mode": "smart",
+      "seed": 419,
+      "steps": 9933,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2891,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6522,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9933,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3011,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6642,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 400,
+      "steps": 1974,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 390,
+      "collected": 39,
+      "firstLoss": 442,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 401,
+      "steps": 1452,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 330,
+      "collected": 33,
+      "firstLoss": 551,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 402,
+      "steps": 1369,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 220,
+      "collected": 22,
+      "firstLoss": 423,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 403,
+      "steps": 2423,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 500,
+      "collected": 46,
+      "firstLoss": 1183,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 404,
+      "steps": 2786,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 460,
+      "collected": 42,
+      "firstLoss": 397,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 405,
+      "steps": 1956,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 350,
+      "collected": 35,
+      "firstLoss": 448,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 406,
+      "steps": 1614,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 330,
+      "collected": 33,
+      "firstLoss": 515,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 407,
+      "steps": 2003,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 260,
+      "collected": 26,
+      "firstLoss": 534,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 408,
+      "steps": 2045,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 330,
+      "collected": 29,
+      "firstLoss": 1005,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 409,
+      "steps": 1733,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 350,
+      "collected": 35,
+      "firstLoss": 636,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 410,
+      "steps": 1436,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 310,
+      "collected": 31,
+      "firstLoss": 350,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 411,
+      "steps": 1423,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 320,
+      "collected": 32,
+      "firstLoss": 396,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 412,
+      "steps": 1366,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 240,
+      "collected": 24,
+      "firstLoss": 534,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 413,
+      "steps": 1500,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 290,
+      "collected": 29,
+      "firstLoss": 455,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 414,
+      "steps": 1662,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 250,
+      "collected": 25,
+      "firstLoss": 402,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 415,
+      "steps": 1168,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 190,
+      "collected": 19,
+      "firstLoss": 442,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 416,
+      "steps": 1394,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 250,
+      "collected": 25,
+      "firstLoss": 531,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 417,
+      "steps": 1330,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 350,
+      "collected": 35,
+      "firstLoss": 368,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 418,
+      "steps": 1522,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 230,
+      "collected": 23,
+      "firstLoss": 442,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "random",
+      "seed": 419,
+      "steps": 3186,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 640,
+      "collected": 52,
+      "firstLoss": 1438,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 400,
+      "steps": 1570,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 620,
+      "collected": 58,
+      "firstLoss": 889,
+      "errors": 4,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 401,
+      "steps": 4712,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2060,
+      "collected": 162,
+      "firstLoss": 1117,
+      "errors": 11,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3108,
+          "lives": 2,
+          "score": 1400
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3228,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 402,
+      "steps": 4255,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1710,
+      "collected": 155,
+      "firstLoss": 3255,
+      "errors": 6,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2811,
+          "lives": 3,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2931,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 403,
+      "steps": 2956,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1100,
+      "collected": 98,
+      "firstLoss": 1785,
+      "errors": 8,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 404,
+      "steps": 6376,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2420,
+      "collected": 210,
+      "firstLoss": 377,
+      "errors": 16,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3209,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3329,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 405,
+      "steps": 3592,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1530,
+      "collected": 117,
+      "firstLoss": 804,
+      "errors": 13,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3167,
+          "lives": 1,
+          "score": 1400
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3287,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 406,
+      "steps": 6042,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2370,
+      "collected": 209,
+      "firstLoss": 291,
+      "errors": 11,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2962,
+          "lives": 2,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3082,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 407,
+      "steps": 9533,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3091,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6602,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9533,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3211,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6722,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 408,
+      "steps": 1827,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 800,
+      "collected": 72,
+      "firstLoss": 740,
+      "errors": 1,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 409,
+      "steps": 1934,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 730,
+      "collected": 65,
+      "firstLoss": 1167,
+      "errors": 5,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 410,
+      "steps": 7055,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2670,
+      "collected": 235,
+      "firstLoss": 4506,
+      "errors": 13,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6558,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6678,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 411,
+      "steps": 2068,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 870,
+      "collected": 79,
+      "firstLoss": 463,
+      "errors": 2,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 412,
+      "steps": 3744,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1330,
+      "collected": 117,
+      "firstLoss": 1315,
+      "errors": 5,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3366,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3486,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 413,
+      "steps": 2103,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 750,
+      "collected": 67,
+      "firstLoss": 786,
+      "errors": 9,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 414,
+      "steps": 7110,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3060,
+      "collected": 234,
+      "firstLoss": 996,
+      "errors": 16,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3087,
+          "lives": 2,
+          "score": 1400
+        },
+        {
+          "level": 2,
+          "step": 6593,
+          "lives": 1,
+          "score": 2880
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3207,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6713,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2880,
+          "scoreAfter": 2880,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 415,
+      "steps": 2895,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1070,
+      "collected": 95,
+      "firstLoss": 163,
+      "errors": 8,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 416,
+      "steps": 7568,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3010,
+      "collected": 249,
+      "firstLoss": 4079,
+      "errors": 18,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2931,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6570,
+          "lives": 2,
+          "score": 2680
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3051,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6690,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 417,
+      "steps": 5294,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2100,
+      "collected": 186,
+      "firstLoss": 352,
+      "errors": 11,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3123,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3243,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 418,
+      "steps": 5814,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2280,
+      "collected": 200,
+      "firstLoss": 1556,
+      "errors": 12,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3187,
+          "lives": 2,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3307,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "nearest",
+      "seed": 419,
+      "steps": 2639,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1300,
+      "collected": 94,
+      "firstLoss": 163,
+      "errors": 7,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 400,
+      "steps": 10373,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 28,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3291,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7002,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10373,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3411,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7122,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 401,
+      "steps": 10813,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 27,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3331,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7122,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10813,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3451,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7242,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 402,
+      "steps": 9053,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 16,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2811,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6322,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9053,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2931,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6442,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 403,
+      "steps": 10573,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 34,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3451,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7362,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10573,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3571,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7482,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 404,
+      "steps": 9373,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3051,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6442,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9373,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3171,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6562,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 405,
+      "steps": 10853,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 38,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3611,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7562,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10853,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3731,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7682,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 406,
+      "steps": 11893,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 30,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2851,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8282,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11893,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2971,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8402,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 407,
+      "steps": 10453,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 27,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3331,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7322,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10453,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3451,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7442,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 408,
+      "steps": 10413,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2851,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7322,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10413,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2971,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7442,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 409,
+      "steps": 9693,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2771,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6402,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 9693,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2891,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 6522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 410,
+      "steps": 10293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 4040,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3251,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7122,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10293,
+          "lives": 3,
+          "score": 4040
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3371,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7242,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 411,
+      "steps": 11699,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 2506,
+      "errors": 30,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3697,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8168,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11699,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3817,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8288,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 412,
+      "steps": 10413,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3371,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7442,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10413,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3491,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7562,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 413,
+      "steps": 10753,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 29,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3391,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7502,
+          "lives": 3,
+          "score": 2680
+        },
+        {
+          "level": 3,
+          "step": 10753,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3511,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7622,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2680,
+          "scoreAfter": 2680,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 414,
+      "steps": 11773,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 30,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3171,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8122,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11773,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3291,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8242,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 415,
+      "steps": 10773,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 4171,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7882,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10773,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4291,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8002,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 416,
+      "steps": 10373,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3371,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7482,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10373,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3491,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7602,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 417,
+      "steps": 10493,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3131,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7402,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10493,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3251,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 418,
+      "steps": 10093,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3451,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7242,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10093,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3571,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7362,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "hard",
+      "mode": "smart",
+      "seed": 419,
+      "steps": 10973,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3840,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3091,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7402,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10973,
+          "lives": 3,
+          "score": 3840
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3211,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 400,
+      "steps": 1197,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 270,
+      "collected": 27,
+      "firstLoss": 306,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 401,
+      "steps": 1203,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 260,
+      "collected": 26,
+      "firstLoss": 621,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 402,
+      "steps": 903,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 220,
+      "collected": 22,
+      "firstLoss": 200,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 403,
+      "steps": 1407,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 410,
+      "collected": 41,
+      "firstLoss": 469,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 404,
+      "steps": 1204,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 180,
+      "collected": 18,
+      "firstLoss": 279,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 405,
+      "steps": 1077,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 210,
+      "collected": 21,
+      "firstLoss": 209,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 406,
+      "steps": 959,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 140,
+      "collected": 14,
+      "firstLoss": 248,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 407,
+      "steps": 889,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 170,
+      "collected": 17,
+      "firstLoss": 271,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 408,
+      "steps": 1277,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 250,
+      "collected": 21,
+      "firstLoss": 707,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 409,
+      "steps": 1145,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 190,
+      "collected": 19,
+      "firstLoss": 416,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 410,
+      "steps": 1291,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 200,
+      "collected": 20,
+      "firstLoss": 245,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 411,
+      "steps": 1035,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 250,
+      "collected": 25,
+      "firstLoss": 367,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 412,
+      "steps": 1047,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 220,
+      "collected": 22,
+      "firstLoss": 217,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 413,
+      "steps": 1064,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 250,
+      "collected": 25,
+      "firstLoss": 322,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 414,
+      "steps": 1097,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 230,
+      "collected": 23,
+      "firstLoss": 243,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 415,
+      "steps": 1022,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 190,
+      "collected": 19,
+      "firstLoss": 367,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 416,
+      "steps": 935,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 130,
+      "collected": 13,
+      "firstLoss": 246,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 417,
+      "steps": 1045,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 140,
+      "collected": 14,
+      "firstLoss": 257,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 418,
+      "steps": 932,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 200,
+      "collected": 20,
+      "firstLoss": 185,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "random",
+      "seed": 419,
+      "steps": 1941,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 460,
+      "collected": 38,
+      "firstLoss": 1236,
+      "errors": 0,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 400,
+      "steps": 1308,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 520,
+      "collected": 48,
+      "firstLoss": 775,
+      "errors": 2,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 401,
+      "steps": 1739,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 700,
+      "collected": 62,
+      "firstLoss": 978,
+      "errors": 1,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 402,
+      "steps": 3702,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1450,
+      "collected": 129,
+      "firstLoss": 1157,
+      "errors": 6,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3037,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3157,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 403,
+      "steps": 2399,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 970,
+      "collected": 89,
+      "firstLoss": 938,
+      "errors": 8,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 404,
+      "steps": 1476,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 640,
+      "collected": 60,
+      "firstLoss": 252,
+      "errors": 4,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 405,
+      "steps": 1569,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 620,
+      "collected": 54,
+      "firstLoss": 673,
+      "errors": 7,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 406,
+      "steps": 3612,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1340,
+      "collected": 118,
+      "firstLoss": 1518,
+      "errors": 7,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3147,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3267,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 407,
+      "steps": 3988,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1750,
+      "collected": 151,
+      "firstLoss": 1415,
+      "errors": 9,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2927,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3047,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 408,
+      "steps": 2317,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 970,
+      "collected": 89,
+      "firstLoss": 655,
+      "errors": 1,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 409,
+      "steps": 3548,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1340,
+      "collected": 118,
+      "firstLoss": 1037,
+      "errors": 9,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3123,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3243,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 410,
+      "steps": 4679,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2070,
+      "collected": 167,
+      "firstLoss": 1758,
+      "errors": 11,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3029,
+          "lives": 2,
+          "score": 1400
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3149,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1400,
+          "scoreAfter": 1400,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 411,
+      "steps": 5310,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2190,
+      "collected": 191,
+      "firstLoss": 509,
+      "errors": 11,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3020,
+          "lives": 2,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3140,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 412,
+      "steps": 3266,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1370,
+      "collected": 121,
+      "firstLoss": 975,
+      "errors": 5,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2804,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 2924,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 413,
+      "steps": 2927,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1140,
+      "collected": 98,
+      "firstLoss": 1317,
+      "errors": 10,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 414,
+      "steps": 2436,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 900,
+      "collected": 82,
+      "firstLoss": 1578,
+      "errors": 7,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 415,
+      "steps": 4280,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1740,
+      "collected": 150,
+      "firstLoss": 149,
+      "errors": 12,
+      "reached": 2,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2952,
+          "lives": 1,
+          "score": 1200
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3072,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 416,
+      "steps": 2556,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1070,
+      "collected": 95,
+      "firstLoss": 332,
+      "errors": 6,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 417,
+      "steps": 2786,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1150,
+      "collected": 99,
+      "firstLoss": 2304,
+      "errors": 6,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 418,
+      "steps": 887,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 310,
+      "collected": 31,
+      "firstLoss": 229,
+      "errors": 4,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "nearest",
+      "seed": 419,
+      "steps": 827,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 320,
+      "collected": 32,
+      "firstLoss": 149,
+      "errors": 2,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 400,
+      "steps": 8407,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3000,
+      "collected": 264,
+      "firstLoss": 5156,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3251,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7092,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3371,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7212,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 401,
+      "steps": 11035,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 3340,
+      "collected": 294,
+      "firstLoss": 2163,
+      "errors": 30,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 4007,
+          "lives": 1,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8398,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4127,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8518,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 402,
+      "steps": 10784,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 7002,
+      "errors": 21,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3551,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7453,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10784,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3671,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7573,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 403,
+      "steps": 10950,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 7548,
+      "errors": 35,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3451,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7799,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10950,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3571,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7919,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 404,
+      "steps": 10755,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 2282,
+      "errors": 24,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3633,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7944,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10755,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3753,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8064,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 405,
+      "steps": 3504,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 1010,
+      "collected": 89,
+      "firstLoss": 1015,
+      "errors": 13,
+      "reached": 1,
+      "clears": [],
+      "transitions": []
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 406,
+      "steps": 11265,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 3241,
+      "errors": 28,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3792,
+          "lives": 2,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7814,
+          "lives": 1,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11265,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3912,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7934,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 407,
+      "steps": 11213,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 29,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3891,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7562,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11213,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4011,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7682,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 408,
+      "steps": 10542,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 8231,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3491,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7402,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10542,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3611,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7522,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 409,
+      "steps": 8713,
+      "state": "GAME_OVER",
+      "lives": 0,
+      "score": 2770,
+      "collected": 245,
+      "firstLoss": 1458,
+      "errors": 20,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3830,
+          "lives": 1,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7821,
+          "lives": 1,
+          "score": 2480
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3950,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7941,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 410,
+      "steps": 11297,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 10626,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3531,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8082,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11297,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3651,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8202,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 411,
+      "steps": 10493,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3491,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7322,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10493,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3611,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7442,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 412,
+      "steps": 10643,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 4659,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3011,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 6912,
+          "lives": 1,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10643,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3131,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7032,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 413,
+      "steps": 11005,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 8654,
+      "errors": 29,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3331,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7602,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11005,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3451,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7722,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 414,
+      "steps": 10767,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 6402,
+      "errors": 28,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3371,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7533,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10767,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3491,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7653,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 415,
+      "steps": 10944,
+      "state": "VICTORY",
+      "lives": 2,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 5202,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3371,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7573,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10944,
+          "lives": 2,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3491,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7693,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 416,
+      "steps": 10872,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 4716,
+      "errors": 25,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3371,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7541,
+          "lives": 1,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10872,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3491,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7661,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 417,
+      "steps": 10489,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 5622,
+      "errors": 22,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 2891,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7278,
+          "lives": 1,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10489,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3011,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7398,
+          "livesBefore": 1,
+          "livesAfter": 1,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 418,
+      "steps": 11340,
+      "state": "VICTORY",
+      "lives": 1,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": 7785,
+      "errors": 26,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3971,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 8116,
+          "lives": 2,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 11340,
+          "lives": 1,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 4091,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 8236,
+          "livesBefore": 2,
+          "livesAfter": 2,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    },
+    {
+      "level": "expert",
+      "mode": "smart",
+      "seed": 419,
+      "steps": 10293,
+      "state": "VICTORY",
+      "lives": 3,
+      "score": 3640,
+      "collected": 316,
+      "firstLoss": null,
+      "errors": 23,
+      "reached": 3,
+      "clears": [
+        {
+          "level": 1,
+          "step": 3171,
+          "lives": 3,
+          "score": 1200
+        },
+        {
+          "level": 2,
+          "step": 7442,
+          "lives": 3,
+          "score": 2480
+        },
+        {
+          "level": 3,
+          "step": 10293,
+          "lives": 3,
+          "score": 3640
+        }
+      ],
+      "transitions": [
+        {
+          "from": 1,
+          "to": 2,
+          "step": 3291,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 1200,
+          "scoreAfter": 1200,
+          "remaining": 112
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "step": 7562,
+          "livesBefore": 3,
+          "livesAfter": 3,
+          "scoreBefore": 2480,
+          "scoreAfter": 2480,
+          "remaining": 100
+        }
+      ]
+    }
+  ]
+}
